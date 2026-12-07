@@ -1,5 +1,2 @@
-with open('requirements.txt', 'w') as f:
-    f.write('''streamlit>=1.20.0
-matplotlib>=3.5.0
-''')
-print("Plik requirements.txt zostal wygenerowany pomyślnie!")
+streamlit
+matplotlib
