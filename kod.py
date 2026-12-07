@@ -1,5 +1,4 @@
-with open('app.py', 'w', encoding='utf-8') as f:
-    f.write('''import streamlit as st
+import streamlit as st
 import matplotlib.pyplot as plt
 import matplotlib.patches as patches
 
@@ -135,5 +134,3 @@ plt.axis('off')
 
 # Wyświetlenie wykresu w Streamlit
 st.pyplot(fig)
-''')
-print("Plik app.py zostal wygenerowany pomyślnie!")
